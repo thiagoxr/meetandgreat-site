@@ -36,33 +36,22 @@
     return "https://wa.me/" + digits + "?text=" + encodeURIComponent(msg);
   }
 
-  function oppDetailHTML(card) {
-    if (!card.detail) return "";
-    var paragraphs = String(card.detail).split(/\n\s*\n/).map(function (p) {
-      return "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>";
-    }).join("");
-    return (
-      '<div class="opp-detail">' +
-      (card.image ? '<img src="' + esc(card.image) + '" alt="' + esc(card.name) + '" loading="lazy">' : '<div class="opp-detail-placeholder" aria-hidden="true"></div>') +
-      paragraphs +
-      "</div>"
-    );
-  }
-
   function oppCardHTML(card) {
-    var hasDetail = !!card.detail;
+    var pos = card.imagePosition ? ' style="object-position:' + esc(card.imagePosition) + ';"' : "";
     return (
       '<div class="opp-card">' +
+      '<div class="opp-media">' +
+      (card.image ? '<img src="' + esc(card.image) + '" alt="' + esc(card.name) + '" loading="lazy"' + pos + ">" : "") +
+      "</div>" +
+      '<div class="opp-body">' +
       "<h4>" + esc(card.name) + "</h4>" +
-      (card.location ? '<span class="loc">' + esc(card.location) + "</span>" : "") +
+      '<span class="loc">' + esc(card.location || "") + "</span>" +
       "<p>" + esc(card.description) + "</p>" +
       '<div class="opp-meta"><div><b>' + esc(card.value) + "</b><span>" + esc(card.valueLabel) + "</span></div>" +
       "<div><b>" + esc(card.period) + "</b><span>" + esc(card.periodLabel) + "</span></div></div>" +
-      (hasDetail ? oppDetailHTML(card) : "") +
       '<div class="opp-actions">' +
       '<a class="interest" href="contato.html?interesse=' + esc(card.interestQuery) + '">Tenho interesse →</a>' +
-      "</div>" +
-      "</div>"
+      "</div></div></div>"
     );
   }
 
