@@ -221,6 +221,39 @@ collections:
               - { label: "Botão · texto", name: "primaryText", widget: "string" }
               - { label: "Botão · link", name: "primaryLink", widget: "string" }
 
+  - name: "parceiros"
+    label: "Parceiros"
+    files:
+      - file: "content/parceiros.json"
+        label: "Conteúdo da página Parceiros"
+        name: "parceiros"
+        fields:
+          - label: "Introdução"
+            name: "intro"
+            widget: "object"
+            fields:
+              - { label: "Tagline", name: "tagline", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descrição", name: "description", widget: "text" }
+          - label: "Marcas parceiras"
+            name: "brands"
+            widget: "list"
+            summary: "{{name}}"
+            fields:
+              - { label: "Nome da marca", name: "name", widget: "string" }
+              - { label: "Logo", name: "logo", widget: "image" }
+              - { label: "Ocultar esta marca", name: "hidden", widget: "boolean", default: false }
+          - label: "CTA Final"
+            name: "ctaFinal"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descrição", name: "description", widget: "text" }
+              - { label: "Botão 1 · texto", name: "primaryText", widget: "string" }
+              - { label: "Botão 1 · link", name: "primaryLink", widget: "string" }
+              - { label: "Botão 2 · texto", name: "secondaryText", widget: "string" }
+              - { label: "Botão 2 · link", name: "secondaryLink", widget: "string" }
+
   - name: "contato"
     label: "Contato"
     files:
