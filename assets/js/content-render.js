@@ -283,6 +283,36 @@
       .finally(function () { window.MGReveal.initReveal(); window.MGReveal.initCounters(); });
   }
 
+  // ---------- Parceiros page ----------
+  function renderParceiros() {
+    getJSON("content/parceiros.json")
+      .then(function (data) {
+        if (data.intro) {
+          setText(".tagline", data.intro.tagline);
+          setText("h1", data.intro.title);
+          setText(".tight.bg-dark p", data.intro.description);
+        }
+        var grid = document.querySelector("#partners-grid");
+        if (grid && data.brands) {
+          grid.innerHTML = visible(data.brands).map(function (b) {
+            return (
+              '<div class="partner-logo"><img src="' + esc(b.logo) + '" alt="' + esc(b.name) + '" loading="lazy"></div>'
+            );
+          }).join("");
+        }
+        if (data.ctaFinal) {
+          setText("#cta-final h2", data.ctaFinal.title);
+          setText("#cta-final p", data.ctaFinal.description);
+          var c1 = document.querySelector("#cta-final .btn-primary");
+          if (c1) { c1.textContent = data.ctaFinal.primaryText; c1.setAttribute("href", data.ctaFinal.primaryLink); }
+          var c2 = document.querySelector("#cta-final .btn-outline");
+          if (c2) { c2.textContent = data.ctaFinal.secondaryText; c2.setAttribute("href", data.ctaFinal.secondaryLink); }
+        }
+      })
+      .catch(function (err) { console.warn("content-render (parceiros):", err); })
+      .finally(function () { window.MGReveal.initReveal(); window.MGReveal.initCounters(); });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.body.getAttribute("data-page");
     if (page === "home") renderHome();
@@ -290,5 +320,6 @@
     else if (page === "sobre") renderSobre();
     else if (page === "cadastro") renderCadastro();
     else if (page === "contato") renderContato();
+    else if (page === "parceiros") renderParceiros();
   });
 })();
