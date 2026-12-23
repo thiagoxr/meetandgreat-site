@@ -12,21 +12,9 @@
     "title": "Relevância e diferenciação, gerando estima e conhecimento",
     "description": "Nossa missão é clara: conectar as melhores marcas às melhores oportunidades, desenvolvendo a presença de nossos parceiros e promovendo experiências autênticas que permanecem na memória. Liderada por executivos de renome no mercado brasileiro, a MeetandGreat.Co está pronta para revolucionar a forma como você interage com eventos, capta patrocínios e promove ativações da sua marca.",
     "items": [
-      {
-        "title": "Conhecimento e autoridade regional",
-        "description": "Nascemos em Porto Alegre e sabemos exatamente como criar relacionamentos verdadeiros com o mercado do Rio Grande do Sul: a conexão que faltava entre sua marca e o Sul do país.",
-        "hidden": false
-      },
-      {
-        "title": "Portfólio diversificado",
-        "description": "Esportes, espaços públicos, cultura, gastronomia, negócios, tecnologia e causas sociais: encontramos o encaixe certo para o seu orçamento e objetivo de marca.",
-        "hidden": false
-      },
-      {
-        "title": "Incentivo fiscal",
-        "description": "Vários projetos do portfólio têm aprovação via Lei Rouanet, ProAC ICMS e Lei do Audiovisual, reduzindo o custo efetivo do patrocínio para sua empresa.",
-        "hidden": false
-      }
+      { "title": "Conhecimento e autoridade regional", "description": "Nascemos em Porto Alegre e sabemos exatamente como criar relacionamentos verdadeiros com o mercado do Rio Grande do Sul: a conexão que faltava entre sua marca e o Sul do país.", "hidden": false },
+      { "title": "Portfólio diversificado", "description": "Esportes, negócios, espaços públicos, gastronomia, comunicação e causas sociais: encontramos o encaixe certo para o seu orçamento e objetivo de marca.", "hidden": false },
+      { "title": "Incentivo fiscal", "description": "Projetos do portfólio têm aprovação via Lei Rouanet (Pronac), reduzindo o custo efetivo do patrocínio para sua empresa.", "hidden": false }
     ]
   },
   "verticalsSection": {
@@ -37,36 +25,68 @@
   "cases": {
     "eyebrow": "Nossos cases",
     "title": "Histórico com eventos de peso no cenário nacional",
-    "description": "Do South Summit Brazil e Netshoes Run Porto Alegre ao Prêmio iBest 2025, atuamos em projetos que já movimentaram multidões e viraram referência de construção de marca no Rio Grande do Sul e no Brasil.",
-    "photoOne": {
-      "image": "assets/img/cases-southsummit.jpg",
-      "label": "South Summit Brazil"
-    },
-    "photoTwo": {
-      "image": "/assets/img/netshoesrunpoa_ii_nov25.jpg",
-      "label": "Netshoes Run Porto Alegre"
-    },
-    "photoThree": {
-      "image": "assets/img/cases-ibest.jpg",
-      "label": "Prêmio iBest 2025"
-    },
+    "description": "Experiências que conectam marcas, pessoas e oportunidades.",
+    "items": [
+          {
+                "title": "South Summit Brazil",
+                "category": "Eventos & Congressos",
+                "date": "2022 · 2023 · 2024",
+                "image": "assets/img/cases/south-summit.jpg",
+                "description": "O South Summit Brazil conecta inovação, negócios e investimentos. Participamos das três primeiras edições (2022, 2023 e 2024), com 22 mil pessoas por edição, colocando Porto Alegre como referência em inovação, negócios e construção de marcas.",
+                "linkLabel": "Vídeo South Summit Brazil 2024",
+                "link": "https://youtu.be/eKM41cayQEQ"
+          },
+          {
+                "title": "Prêmio iBest 2025",
+                "category": "Premiação",
+                "date": "13/02/2025",
+                "image": "assets/img/cases/ibest-2025.jpg",
+                "description": "A edição do Prêmio iBest 2025 fortaleceu a cidade após as enchentes como destaque nacional no universo digital, consolidando-se como uma plataforma de visibilidade, inovação e construção de marcas junto dos influenciadores.",
+                "linkLabel": "Vídeo da cerimônia e premiação",
+                "link": "https://youtu.be/HXH3Sd7mB6g"
+          },
+          {
+                "title": "Unimed Tennis Cup 25",
+                "category": "Torneio de Tênis",
+                "date": "16/11/2025",
+                "image": "assets/img/cases/unimed-tennis-cup-25.jpg",
+                "description": "A Unimed assumiu o naming rights da primeira edição do torneio de médicos, a Tennis Cup Porto Alegre, conectando sua marca ao esporte, à saúde, ao bem-estar e ao networking do setor da saúde, realizado no British Club.",
+                "linkLabel": "Unimed Tennis Cup 2025",
+                "link": "https://youtu.be/RpRxjVwjbKs"
+          },
+          {
+                "title": "Netshoes Run POA",
+                "category": "Corrida de Rua",
+                "date": "16/11/2025",
+                "image": "assets/img/cases/netshoes-run-poa.jpg",
+                "description": "Trouxemos a Netshoes Run Tour Adidas pela primeira vez a Porto Alegre, reunindo 3.000 corredores em uma experiência que uniu esporte, saúde e ativação estratégica de marcas.",
+                "linkLabel": "1ª edição Netshoes Run POA",
+                "link": "https://www.instagram.com/reel/DRIktWdCePp/"
+          },
+          {
+                "title": "Centenário de Guaíba",
+                "category": "Festival",
+                "date": "",
+                "image": "assets/img/cases/centenario-guaiba.jpg",
+                "description": "Organizamos junto à prefeitura o projeto para a celebração dos 100 anos de Guaíba, que reuniu música, cultura e comunidade em um show gratuito do artista Dilsinho, valorizando a história do município e fortalecendo as marcas parceiras e locais.",
+                "linkLabel": "Dilsinho no Centenário de Guaíba",
+                "link": "https://www.instagram.com/reel/DegAfdMI_H7/"
+          },
+          {
+                "title": "AMRIGS Tennis Cup 26",
+                "category": "Torneio de Tênis",
+                "date": "17/10/2026",
+                "image": "assets/img/cases/amrigs-tennis-cup-26.jpg",
+                "description": "Produzimos a 2ª edição, em que a AMRIGS assumiu o naming rights do torneio Tennis Cup Porto Alegre, em 2026, fortalecendo sua conexão com a classe médica por meio do esporte, da saúde e do bem-estar, realizado no clube Sociedade Libanesa.",
+                "linkLabel": "Melhores momentos do evento",
+                "link": "https://www.instagram.com/reel/Df2nPn5Sjsq/"
+          }
+    ],
     "stats": [
-      {
-        "value": "100 mil+",
-        "label": "pessoas alcançadas presencialmente em ativações dos diferentes segmentos de atuação"
-      },
-      {
-        "value": "1 Bi+",
-        "label": "pessoas impactadas via redes sociais e demais canais de comunicação e mídia"
-      },
-      {
-        "value": "200+",
-        "label": "marcas parceiras em projetos de patrocínio"
-      },
-      {
-        "value": "R$90 Mi+",
-        "label": "captados em patrocínios diretos, indiretos e parcerias comerciais"
-      }
+      { "value": "100 mil+", "label": "pessoas alcançadas presencialmente em ativações dos diferentes segmentos de atuação" },
+      { "value": "1 Bi+", "label": "pessoas impactadas via redes sociais e demais canais de comunicação e mídia" },
+      { "value": "200+", "label": "marcas parceiras em projetos de patrocínio" },
+      { "value": "R$90 Mi+", "label": "captados em patrocínios diretos, indiretos e parcerias comerciais" }
     ]
   },
   "ctaFinal": {
