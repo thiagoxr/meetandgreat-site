@@ -120,8 +120,9 @@ collections:
                   - { label: "Período/Data", name: "period", widget: "string" }
                   - { label: "Legenda do período (ex.: data)", name: "periodLabel", widget: "string" }
                   - { label: "Parâmetro do botão de interesse (não alterar)", name: "interestQuery", widget: "string" }
-                  - { label: "Imagem (aba de detalhes)", name: "image", widget: "image", required: false }
-                  - { label: "Descrição completa (aba de detalhes)", name: "detail", widget: "text", required: false }
+                  - { label: "Imagem do card", name: "image", widget: "image", required: false }
+                  - { label: "Posição da imagem (ex.: 50% 25%)", name: "imagePosition", widget: "string", required: false }
+                  - { label: "Descrição completa (não exibida no card)", name: "detail", widget: "text", required: false }
                   - { label: "Ocultar este card", name: "hidden", widget: "boolean", default: false }
 
   - name: "sobre"
