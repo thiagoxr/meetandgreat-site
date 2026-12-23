@@ -826,6 +826,39 @@ footer a.social-link svg { width: 16px; height: 16px; flex-shrink: 0; }
 .social-pill svg { width: 17px; height: 17px; flex-shrink: 0; }
 .social-pill:hover { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
 
+/* ---------- Partners logo grid ---------- */
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+.partner-logo {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  height: 108px;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.partner-logo:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+.partner-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  .partners-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 680px) {
+  .partners-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .partner-logo { height: 88px; padding: 14px; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .stats-band::before { width: 280px; height: 280px; right: -90px; top: -100px; opacity: .22; }
