@@ -24,20 +24,22 @@
           "interestQuery": "FT+Run",
           "hidden": false,
           "image": "assets/img/portfolio/ft-run.jpg",
-          "detail": "Organizada pela Fundação Tênis, a FT Run é um evento de corrida de rua em Porto Alegre que une esporte, inclusão social e bem-estar, arrecadando fundos para projetos educacionais que transformam a vida de jovens talentos.\n\nSeja um parceiro da FT Run e mostre que sua marca joga junto com a inclusão e o esporte."
+          "detail": "Organizada pela Fundação Tênis, a FT Run é um evento de corrida de rua em Porto Alegre que une esporte, inclusão social e bem-estar, arrecadando fundos para projetos educacionais que transformam a vida de jovens talentos.\n\nSeja um parceiro da FT Run e mostre que sua marca joga junto com a inclusão e o esporte.",
+          "imagePosition": ""
         },
         {
           "location": "Porto Alegre - RS",
           "hidden": false,
           "valueLabel": "investimento",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "name": "3ª Edição Tennis Cup 2027",
           "description": "Torneio de tênis para médicos que une esporte, saúde e relacionamento, com oportunidade de naming rights.",
           "value": "R$ 8.000 – R$ 50.000",
           "period": "02 e 03/10/2027",
           "interestQuery": "Tennis+Cup+2027",
           "image": "assets/img/portfolio/tennis-cup-2027.jpg",
-          "detail": "A 3ª edição do Tennis Cup Porto Alegre 2027 conecta esporte, saúde e relacionamento em um torneio de tênis voltado para os médicos, em comemoração ao mês do aniversário do médico. O evento incentiva o bem-estar, promove networking e oferece experiências diferenciadas por meio de ativações de marca, serviços de saúde e lazer.\n\nA edição de 2027 oferece a oportunidade de aquisição do naming rights, conectando sua marca a um público qualificado por meio do esporte e da saúde."
+          "detail": "A 3ª edição do Tennis Cup Porto Alegre 2027 conecta esporte, saúde e relacionamento em um torneio de tênis voltado para os médicos, em comemoração ao mês do aniversário do médico. O evento incentiva o bem-estar, promove networking e oferece experiências diferenciadas por meio de ativações de marca, serviços de saúde e lazer.\n\nA edição de 2027 oferece a oportunidade de aquisição do naming rights, conectando sua marca a um público qualificado por meio do esporte e da saúde.",
+          "imagePosition": "50% 22%"
         },
         {
           "name": "Inside the Court",
@@ -50,7 +52,8 @@
           "interestQuery": "Inside+the+Court",
           "hidden": false,
           "image": "assets/img/portfolio/inside-the-court.jpg",
-          "detail": "Experiência exclusiva que traz a Porto Alegre o ex-Top 8 do mundo Diego Schwartzman, para uma jornada imersiva dentro e fora da quadra, com clínica, interação com atletas e experiências premium para poucos convidados.\n\nAssocie sua marca a uma plataforma proprietária de conexão, exclusividade e alto nível."
+          "detail": "Experiência exclusiva que traz a Porto Alegre o ex-Top 8 do mundo Diego Schwartzman, para uma jornada imersiva dentro e fora da quadra, com clínica, interação com atletas e experiências premium para poucos convidados.\n\nAssocie sua marca a uma plataforma proprietária de conexão, exclusividade e alto nível.",
+          "imagePosition": ""
         },
         {
           "location": "Porto Alegre - RS",
@@ -63,20 +66,22 @@
           "period": "2027",
           "interestQuery": "Brazuca+League",
           "image": "assets/img/portfolio/brazuca-league.jpg",
-          "detail": "A Brazuca League é uma liga de futebol 7 que une esporte, entretenimento e cultura brasileira, reunindo times exclusivos, atletas, grandes influenciadores e ex-jogadores, com transmissões pelo ATL TV e GZH (Grupo RBS) e forte presença digital.\n\nMais do que uma competição, é uma plataforma de sportainment e conexão com uma nova geração de fãs, onde as marcas entram no jogo por meio de ativações criativas, conteúdo e experiências."
+          "detail": "A Brazuca League é uma liga de futebol 7 que une esporte, entretenimento e cultura brasileira, reunindo times exclusivos, atletas, grandes influenciadores e ex-jogadores, com transmissões pelo ATL TV e GZH (Grupo RBS) e forte presença digital.\n\nMais do que uma competição, é uma plataforma de sportainment e conexão com uma nova geração de fãs, onde as marcas entram no jogo por meio de ativações criativas, conteúdo e experiências.",
+          "imagePosition": ""
         },
         {
           "name": "Netshoes Run Tour Adidas 2026",
           "location": "São Paulo, Brasília e Recife",
           "description": "Um dos maiores circuitos de corridas de rua do País, com três etapas em 2026 e milhares de participantes por etapa.",
           "value": "R$ 17.500 – R$ 500.250",
-          "valueLabel": "por etapa",
+          "valueLabel": "investimento",
           "period": "2026",
-          "periodLabel": "data/período",
+          "periodLabel": "período",
           "interestQuery": "Netshoes+Run+Tour+Adidas+2026",
           "hidden": true,
           "image": "assets/img/portfolio/netshoes-run-tour-adidas-2026.jpg",
-          "detail": "Um dos maiores circuitos de corridas de rua do País, com três etapas em 2026 em São Paulo, Brasília e Recife, atraindo milhares de participantes e consolidando-se como uma das principais plataformas de construção de marca do mercado brasileiro.\n\nSeja parceiro da Netshoes Run Tour Adidas e alcance um público ativo e engajado."
+          "detail": "Um dos maiores circuitos de corridas de rua do País, com três etapas em 2026 em São Paulo, Brasília e Recife, atraindo milhares de participantes e consolidando-se como uma das principais plataformas de construção de marca do mercado brasileiro.\n\nSeja parceiro da Netshoes Run Tour Adidas e alcance um público ativo e engajado.",
+          "imagePosition": ""
         },
         {
           "name": "2ª Edição da Liga Run",
@@ -85,11 +90,12 @@
           "value": "R$ 15.000 – R$ 250.000",
           "valueLabel": "investimento",
           "period": "13/09/2026",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "interestQuery": "Liga+Run",
           "hidden": true,
           "image": "assets/img/portfolio/liga-run.jpg",
-          "detail": "A Liga Feminina de Combate ao Câncer do Rio Grande do Sul promove uma corrida de rua beneficente, idealizada pela influenciadora Antônia Ranzolin Falcão, que busca conscientizar sobre o diagnóstico precoce do câncer e promover hábitos saudáveis.\n\nSeja um parceiro da Liga Run e associe sua marca a uma causa que transforma vidas."
+          "detail": "A Liga Feminina de Combate ao Câncer do Rio Grande do Sul promove uma corrida de rua beneficente, idealizada pela influenciadora Antônia Ranzolin Falcão, que busca conscientizar sobre o diagnóstico precoce do câncer e promover hábitos saudáveis.\n\nSeja um parceiro da Liga Run e associe sua marca a uma causa que transforma vidas.",
+          "imagePosition": ""
         },
         {
           "name": "Panvel Run 2026",
@@ -98,24 +104,26 @@
           "value": "R$ 40.000 – R$ 160.000",
           "valueLabel": "investimento",
           "period": "08/11/2026",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "interestQuery": "Panvel+Run",
           "hidden": true,
           "image": "assets/img/portfolio/panvel-run.jpg",
-          "detail": "Organizada pelo Grupo Panvel, a corrida oferece distâncias para todos os níveis, além de aquecimento, entretenimento e serviços de saúde, promovendo bem-estar e um estilo de vida ativo para clientes e comunidade.\n\nApoie a Panvel Run e aumente sua visibilidade enquanto impacta positivamente a comunidade."
+          "detail": "Organizada pelo Grupo Panvel, a corrida oferece distâncias para todos os níveis, além de aquecimento, entretenimento e serviços de saúde, promovendo bem-estar e um estilo de vida ativo para clientes e comunidade.\n\nApoie a Panvel Run e aumente sua visibilidade enquanto impacta positivamente a comunidade.",
+          "imagePosition": ""
         },
         {
           "name": "MegaRace OCR 2026",
           "location": "Rio Grande do Sul",
           "description": "Circuito de aventura e superação (OCR, Trail e Ninja), uma das mais potentes plataformas de posicionamento de marca no Sul do Brasil.",
           "value": "R$ 60.000 – R$ 360.000",
-          "valueLabel": "por etapa",
+          "valueLabel": "investimento",
           "period": "Temporada 2026",
           "periodLabel": "período",
           "interestQuery": "MegaRace+OCR+2026",
           "hidden": true,
           "image": "assets/img/portfolio/megarace-ocr-2026.jpg",
-          "detail": "Circuito de aventura e superação que reúne provas de OCR, Trail e Ninja, atraindo milhares de atletas e famílias apaixonadas por um estilo de vida saudável. Uma das mais potentes plataformas de construção de marca do Sul do Brasil.\n\nAssocie sua marca aos conceitos de excelência e superação da MegaRace 2026."
+          "detail": "Circuito de aventura e superação que reúne provas de OCR, Trail e Ninja, atraindo milhares de atletas e famílias apaixonadas por um estilo de vida saudável. Uma das mais potentes plataformas de construção de marca do Sul do Brasil.\n\nAssocie sua marca aos conceitos de excelência e superação da MegaRace 2026.",
+          "imagePosition": ""
         },
         {
           "name": "5ª Meia Maratona Laghetto",
@@ -124,11 +132,12 @@
           "value": "R$ 20.000 – R$ 100.000",
           "valueLabel": "investimento",
           "period": "06/09/2026",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "interestQuery": "Meia+Maratona+Laghetto",
           "hidden": true,
           "image": "assets/img/portfolio/meia-maratona-laghetto.jpg",
-          "detail": "Organizada pela Rede Laghetto de Hotéis em Gramado, na Serra Gaúcha, a prova reúne corredores de diversos níveis em percursos de 21km, 7km, 3km e Kids, unindo turismo, esporte e bem-estar em cenário privilegiado.\n\nSeja parceiro da Meia Maratona Laghetto e conquiste um público seleto em um cenário inspirador."
+          "detail": "Organizada pela Rede Laghetto de Hotéis em Gramado, na Serra Gaúcha, a prova reúne corredores de diversos níveis em percursos de 21km, 7km, 3km e Kids, unindo turismo, esporte e bem-estar em cenário privilegiado.\n\nSeja parceiro da Meia Maratona Laghetto e conquiste um público seleto em um cenário inspirador.",
+          "imagePosition": ""
         },
         {
           "name": "2ª Edição AMRIGS Tennis Cup",
@@ -137,11 +146,12 @@
           "value": "R$ 20.000 – R$ 150.000",
           "valueLabel": "investimento",
           "period": "17–18/10/2026",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "interestQuery": "AMRIGS+Tennis+Cup",
           "hidden": true,
           "image": "assets/img/portfolio/amrigs-tennis-cup.jpg",
-          "detail": "Torneio de tênis amador com naming da AMRIGS, voltado ao público do setor de saúde, incentivando a prática esportiva e o bem-estar com ativações, serviços de saúde e networking qualificado entre os participantes.\n\nSeja parceiro da AMRIGS Tennis Cup e conecte-se com um público seleto em um ambiente de competição."
+          "detail": "Torneio de tênis amador com naming da AMRIGS, voltado ao público do setor de saúde, incentivando a prática esportiva e o bem-estar com ativações, serviços de saúde e networking qualificado entre os participantes.\n\nSeja parceiro da AMRIGS Tennis Cup e conecte-se com um público seleto em um ambiente de competição.",
+          "imagePosition": ""
         },
         {
           "name": "11ª Edição Matriz Skate Pro",
@@ -154,7 +164,8 @@
           "interestQuery": "Matriz+Skate+Pro",
           "hidden": true,
           "image": "assets/img/portfolio/matriz-skate-pro.jpg",
-          "detail": "Um dos eventos de street skate mais tradicionais do Brasil, reconhecido desde os anos 90 por revelar talentos e promover a cultura urbana, agora com a parceria estratégica da Confederação Brasileira de Skateboarding.\n\nSeja parceiro do Matriz Skate Pro e conecte-se com um público apaixonado por esporte e cultura urbana."
+          "detail": "Um dos eventos de street skate mais tradicionais do Brasil, reconhecido desde os anos 90 por revelar talentos e promover a cultura urbana, agora com a parceria estratégica da Confederação Brasileira de Skateboarding.\n\nSeja parceiro do Matriz Skate Pro e conecte-se com um público apaixonado por esporte e cultura urbana.",
+          "imagePosition": ""
         }
       ]
     },
@@ -173,11 +184,12 @@
           "value": "R$ 50.000 – R$ 950.000",
           "valueLabel": "investimento",
           "period": "22 a 26/11/2027",
-          "periodLabel": "data",
+          "periodLabel": "período",
           "interestQuery": "Better-Cities+Event",
           "hidden": false,
           "image": "assets/img/portfolio/better-cities-event.jpg",
-          "detail": "Pela primeira vez na América do Sul, o Urban Futures em Porto Alegre conecta marcas a líderes globais, gestores públicos, executivos e investidores que estão transformando as cidades. Com foco em inovação, sustentabilidade e desenvolvimento urbano, o evento oferece visibilidade internacional, conexões estratégicas e geração de negócios.\n\nAssocie sua marca à estreia do Urban Futures e fortaleça conexões com tomadores de decisão. Pronac 2617547."
+          "detail": "Pela primeira vez na América do Sul, o Urban Futures em Porto Alegre conecta marcas a líderes globais, gestores públicos, executivos e investidores que estão transformando as cidades. Com foco em inovação, sustentabilidade e desenvolvimento urbano, o evento oferece visibilidade internacional, conexões estratégicas e geração de negócios.\n\nAssocie sua marca à estreia do Urban Futures e fortaleça conexões com tomadores de decisão. Pronac 2617547.",
+          "imagePosition": ""
         },
         {
           "name": "Painel LIDE",
@@ -190,7 +202,8 @@
           "interestQuery": "Painel+LIDE",
           "hidden": false,
           "image": "assets/img/portfolio/painel-lide.jpg",
-          "detail": "Reúne líderes empresariais para debater temas relevantes, com networking de alto nível e acesso a todos os fóruns por um ano, além de protagonismo em 4 iniciativas do LIDE RS ou SC.\n\nSeja um parceiro do Painel LIDE e posicione sua empresa como protagonista entre líderes influentes."
+          "detail": "Reúne líderes empresariais para debater temas relevantes, com networking de alto nível e acesso a todos os fóruns por um ano, além de protagonismo em 4 iniciativas do LIDE RS ou SC.\n\nSeja um parceiro do Painel LIDE e posicione sua empresa como protagonista entre líderes influentes.",
+          "imagePosition": ""
         },
         {
           "name": "Forbes Under 30",
@@ -201,9 +214,10 @@
           "period": "A definir",
           "periodLabel": "período",
           "interestQuery": "Forbes+Under+30",
-          "hidden": false,
+          "hidden": true,
           "image": "assets/img/portfolio/forbes-under-30.jpg",
-          "detail": "Evento que reúne jovens talentos e líderes reconhecidos pela revista Forbes por seu destaque com menos de 30 anos, com palestras, workshops e networking entre mentes brilhantes de diversas áreas.\n\nSeja um parceiro do Forbes Under 30 e posicione sua marca na vanguarda da próxima geração de líderes."
+          "detail": "Evento que reúne jovens talentos e líderes reconhecidos pela revista Forbes por seu destaque com menos de 30 anos, com palestras, workshops e networking entre mentes brilhantes de diversas áreas.\n\nSeja um parceiro do Forbes Under 30 e posicione sua marca na vanguarda da próxima geração de líderes.",
+          "imagePosition": ""
         },
         {
           "name": "3ª Edição Summit Empreender 40+",
@@ -216,7 +230,8 @@
           "interestQuery": "Summit+Empreender+40",
           "hidden": false,
           "image": "assets/img/portfolio/summit-empreender-40.jpg",
-          "detail": "Maior ecossistema do Brasil focado em transformar experiência em vantagem competitiva, com o Summit Empreender 40+ como grande vitrine, evento que na última edição impactou mais de 250 mil pessoas.\n\nApoie esta iniciativa e conecte sua marca a um público altamente qualificado."
+          "detail": "Maior ecossistema do Brasil focado em transformar experiência em vantagem competitiva, com o Summit Empreender 40+ como grande vitrine, evento que na última edição impactou mais de 250 mil pessoas.\n\nApoie esta iniciativa e conecte sua marca a um público altamente qualificado.",
+          "imagePosition": ""
         },
         {
           "location": "Porto Alegre - RS",
@@ -229,7 +244,8 @@
           "period": "2027",
           "interestQuery": "Pixel+Show",
           "image": "assets/img/portfolio/pixel-show.jpg",
-          "detail": "Há mais de 20 anos, o Pixel Show conecta criatividade, cultura, inovação e negócios, consolidando-se como um dos principais encontros da economia criativa no Brasil. Mais de 1 milhão de pessoas já participaram de suas experiências, presencial e digitalmente.\n\nEm 2027, Porto Alegre recebe pela primeira vez o Pixel Show, reunindo artistas, criadores, profissionais, estudantes, empreendedores e marcas em uma experiência que integra arte, design, música, tecnologia, educação e inovação. Pronac 263272."
+          "detail": "Há mais de 20 anos, o Pixel Show conecta criatividade, cultura, inovação e negócios, consolidando-se como um dos principais encontros da economia criativa no Brasil. Mais de 1 milhão de pessoas já participaram de suas experiências, presencial e digitalmente.\n\nEm 2027, Porto Alegre recebe pela primeira vez o Pixel Show, reunindo artistas, criadores, profissionais, estudantes, empreendedores e marcas em uma experiência que integra arte, design, música, tecnologia, educação e inovação. Pronac 263272.",
+          "imagePosition": ""
         },
         {
           "name": "Expointer · ExpoMentes",
@@ -242,7 +258,8 @@
           "interestQuery": "ExpoMentes",
           "hidden": true,
           "image": "assets/img/portfolio/expomentes.jpg",
-          "detail": "Plataforma de conteúdo e negócios dentro da Expointer 2026, a maior feira do agronegócio da América Latina, reunindo empresários, investidores e líderes em um ambiente premium com aprovação via Lei Rouanet.\n\nSeja parceiro do ExpoMentes e posicione sua marca junto a grandes nomes do mercado."
+          "detail": "Plataforma de conteúdo e negócios dentro da Expointer 2026, a maior feira do agronegócio da América Latina, reunindo empresários, investidores e líderes em um ambiente premium com aprovação via Lei Rouanet.\n\nSeja parceiro do ExpoMentes e posicione sua marca junto a grandes nomes do mercado.",
+          "imagePosition": ""
         },
         {
           "name": "Encontro Nacional do Futebol Feminino",
@@ -255,7 +272,8 @@
           "interestQuery": "Futebol+Feminino",
           "hidden": true,
           "image": "assets/img/portfolio/futebol-feminino.jpg",
-          "detail": "Plataforma de conteúdo, networking e negócios no ciclo da Copa do Mundo Feminina FIFA 2027, realizada na Arena do Grêmio, com foco em fortalecer o mercado e o protagonismo feminino no futebol.\n\nSeja parceiro e associe sua marca à diversidade, inovação e liderança no esporte."
+          "detail": "Plataforma de conteúdo, networking e negócios no ciclo da Copa do Mundo Feminina FIFA 2027, realizada na Arena do Grêmio, com foco em fortalecer o mercado e o protagonismo feminino no futebol.\n\nSeja parceiro e associe sua marca à diversidade, inovação e liderança no esporte.",
+          "imagePosition": ""
         },
         {
           "name": "Transcend Wellness",
@@ -268,7 +286,8 @@
           "interestQuery": "Transcend+Wellness",
           "hidden": true,
           "image": "assets/img/portfolio/transcend-wellness.jpg",
-          "detail": "Hub de inovação, saúde, longevidade e wellness em Gramado, na Serra Gaúcha, reunindo líderes e profissionais da saúde em uma experiência exclusiva de conteúdo e geração de negócios.\n\nSeja parceiro do Transcend Wellness e conecte sua marca a um dos mercados que mais crescem no mundo."
+          "detail": "Hub de inovação, saúde, longevidade e wellness em Gramado, na Serra Gaúcha, reunindo líderes e profissionais da saúde em uma experiência exclusiva de conteúdo e geração de negócios.\n\nSeja parceiro do Transcend Wellness e conecte sua marca a um dos mercados que mais crescem no mundo.",
+          "imagePosition": ""
         },
         {
           "name": "Health Business Meeting",
@@ -281,7 +300,8 @@
           "interestQuery": "Health+Business+Meeting",
           "hidden": true,
           "image": "assets/img/portfolio/health-business-meeting.jpg",
-          "detail": "Reúne líderes e inovadores do setor da saúde para dois dias de imersão em aprendizado, networking e estratégias de gestão, voltado a médicos, dentistas e gestores de clínicas.\n\nSeja um parceiro do Health Business Meeting e posicione sua marca como referência em inovação e gestão."
+          "detail": "Reúne líderes e inovadores do setor da saúde para dois dias de imersão em aprendizado, networking e estratégias de gestão, voltado a médicos, dentistas e gestores de clínicas.\n\nSeja um parceiro do Health Business Meeting e posicione sua marca como referência em inovação e gestão.",
+          "imagePosition": ""
         }
       ]
     },
@@ -296,28 +316,30 @@
         {
           "name": "Cais Mauá",
           "location": "Porto Alegre - RS",
-          "description": "Complexo histórico e cultural às margens do Guaíba, com espaços para eventos, gastronomia, cultura e lazer.",
+          "description": "Complexo histórico e cultural às margens do Guaíba, com espaços para eventos, gastronomia e lazer. Naming rights de cada armazém: R$ 5.000.000/ano.",
           "value": "R$ 50.000 – R$ 2.000.000",
-          "valueLabel": "patrocínio/ativação · naming rights de cada armazém R$ 5.000.000/ano",
+          "valueLabel": "investimento",
           "period": "2026–2028",
           "periodLabel": "período",
           "interestQuery": "Cais+Maua",
           "hidden": false,
           "image": "assets/img/portfolio/cais-maua.jpg",
-          "detail": "Complexo histórico e cultural às margens do Guaíba, em Porto Alegre, com espaços para eventos, gastronomia, cultura e lazer, atraindo moradores e turistas em busca de contato com a história da Capital.\n\nSeja um parceiro do Cais Mauá e conecte-se com um público diversificado em um ambiente único."
+          "detail": "Complexo histórico e cultural às margens do Guaíba, em Porto Alegre, com espaços para eventos, gastronomia, cultura e lazer, atraindo moradores e turistas em busca de contato com a história da Capital.\n\nSeja um parceiro do Cais Mauá e conecte-se com um público diversificado em um ambiente único.",
+          "imagePosition": ""
         },
         {
           "name": "Edifício Martinelli",
           "location": "São Paulo - SP",
-          "description": "Primeiro arranha-céu da América Latina, marco arquitetônico com vista panorâmica e eventos culturais.",
+          "description": "Primeiro arranha-céu da América Latina, com vista panorâmica e eventos culturais. Naming rights de R$ 100 a 150 milhões, por 15 ou 20 anos.",
           "value": "R$ 2.000.000 – R$ 6.000.000/ano",
-          "valueLabel": "patrocínio · naming R$ 100.000.000 – R$ 150.000.000",
+          "valueLabel": "investimento",
           "period": "2025–2027",
           "periodLabel": "período",
           "interestQuery": "Edificio+Martinelli",
           "hidden": false,
           "image": "assets/img/portfolio/edificio-martinelli.jpg",
-          "detail": "Marco arquitetônico e histórico de São Paulo, construído na década de 1920 como o primeiro arranha-céu da América Latina, hoje aberto a visitantes para vista panorâmica da cidade e eventos culturais.\n\nSeja um parceiro do Edifício Martinelli e associe sua marca a um ícone da arquitetura paulistana.\n\nPronac 235753."
+          "detail": "Marco arquitetônico e histórico de São Paulo, construído na década de 1920 como o primeiro arranha-céu da América Latina, hoje aberto a visitantes para vista panorâmica da cidade e eventos culturais.\n\nSeja um parceiro do Edifício Martinelli e associe sua marca a um ícone da arquitetura paulistana.\n\nPronac 235753.",
+          "imagePosition": ""
         },
         {
           "name": "Parque Unipraias",
@@ -330,7 +352,8 @@
           "interestQuery": "Parque+Unipraias",
           "hidden": true,
           "image": "assets/img/portfolio/parque-unipraias.jpg",
-          "detail": "Complexo turístico em Balneário Camboriú com teleférico, trilhas ecológicas, mirantes panorâmicos e o trenó de montanha Youhooo!, recebendo mais de 1 milhão de visitantes por ano em experiências únicas em meio à natureza.\n\nSeja parceiro do Parque Unipraias e conecte sua marca a um destino turístico consolidado."
+          "detail": "Complexo turístico em Balneário Camboriú com teleférico, trilhas ecológicas, mirantes panorâmicos e o trenó de montanha Youhooo!, recebendo mais de 1 milhão de visitantes por ano em experiências únicas em meio à natureza.\n\nSeja parceiro do Parque Unipraias e conecte sua marca a um destino turístico consolidado.",
+          "imagePosition": ""
         }
       ]
     },
@@ -353,7 +376,8 @@
           "interestQuery": "Le+Cordon+Bleu",
           "hidden": false,
           "image": "assets/img/portfolio/le-cordon-bleu.jpg",
-          "detail": "Experiência de jantar com aula exclusiva conduzida por experts da renomada escola de gastronomia em sua sede em São Paulo, em um ambiente que evoca uma confraria e celebra o paladar.\n\nSeja um parceiro do Dinner Experience e proporcione momentos de puro requinte a clientes especiais."
+          "detail": "Experiência de jantar com aula exclusiva conduzida por experts da renomada escola de gastronomia em sua sede em São Paulo, em um ambiente que evoca uma confraria e celebra o paladar.\n\nSeja um parceiro do Dinner Experience e proporcione momentos de puro requinte a clientes especiais.",
+          "imagePosition": ""
         },
         {
           "name": "Experience Chef Fabi Artmann",
@@ -366,7 +390,8 @@
           "interestQuery": "Chef+Fabi+Artmann",
           "hidden": false,
           "image": "assets/img/portfolio/chef-fabi-artmann.jpg",
-          "detail": "Fabi Artmann é chef e curadora de experiências gastronômicas com mais de 17 anos de trajetória, formada pelo Institut Paul Bocuse, em Lyon, criando café da manhã, almoços e jantares exclusivos para empresas e grupos selecionados.\n\nAssocie sua marca a experiências que promovem networking qualificado e conexões memoráveis."
+          "detail": "Fabi Artmann é chef e curadora de experiências gastronômicas com mais de 17 anos de trajetória, formada pelo Institut Paul Bocuse, em Lyon, criando café da manhã, almoços e jantares exclusivos para empresas e grupos selecionados.\n\nAssocie sua marca a experiências que promovem networking qualificado e conexões memoráveis.",
+          "imagePosition": ""
         },
         {
           "name": "Sal, Brasa et al",
@@ -379,7 +404,8 @@
           "interestQuery": "Sal+Brasa+et+al",
           "hidden": true,
           "image": "assets/img/portfolio/sal-brasa-et-al.jpg",
-          "detail": "Festival Mundial do Churrasco, uma celebração de três dias que reúne gastronomia, cultura e entretenimento, com competições internacionais, shows e ações sustentáveis, atraindo 50 mil visitantes do Brasil e do mundo.\n\nJunte-se a essa experiência pioneira que transforma a arte do churrasco em algo multissensorial."
+          "detail": "Festival Mundial do Churrasco, uma celebração de três dias que reúne gastronomia, cultura e entretenimento, com competições internacionais, shows e ações sustentáveis, atraindo 50 mil visitantes do Brasil e do mundo.\n\nJunte-se a essa experiência pioneira que transforma a arte do churrasco em algo multissensorial.",
+          "imagePosition": ""
         }
       ]
     },
@@ -402,7 +428,8 @@
           "interestQuery": "Fernando+Carvalho",
           "hidden": false,
           "image": "assets/img/portfolio/fernando-carvalho.jpg",
-          "detail": "Ex-presidente de um dos ciclos mais vitoriosos do Sport Club Internacional, liderando as conquistas da Libertadores e do Mundial FIFA 2006. Hoje é palestrante e criador de conteúdo, referência em gestão esportiva e liderança.\n\nAssocie sua marca a uma plataforma de autoridade, credibilidade e legado vencedor."
+          "detail": "Ex-presidente de um dos ciclos mais vitoriosos do Sport Club Internacional, liderando as conquistas da Libertadores e do Mundial FIFA 2006. Hoje é palestrante e criador de conteúdo, referência em gestão esportiva e liderança.\n\nAssocie sua marca a uma plataforma de autoridade, credibilidade e legado vencedor.",
+          "imagePosition": ""
         },
         {
           "name": "Luciano Potter",
@@ -415,7 +442,8 @@
           "interestQuery": "Luciano+Potter",
           "hidden": false,
           "image": "assets/img/portfolio/luciano-potter.jpg",
-          "detail": "Com mais de 25 anos de experiência no Grupo RBS, Potter é referência de comunicação no Sul do Brasil, com produtos como Potter Entrevista, Aquela História e Histórias do Potter.\n\nFortaleça sua marca junto a um público fiel e engajado com o universo de Potter."
+          "detail": "Com mais de 25 anos de experiência no Grupo RBS, Potter é referência de comunicação no Sul do Brasil, com produtos como Potter Entrevista, Aquela História e Histórias do Potter.\n\nFortaleça sua marca junto a um público fiel e engajado com o universo de Potter.",
+          "imagePosition": ""
         },
         {
           "name": "Brunna Colossi",
@@ -428,7 +456,8 @@
           "interestQuery": "Brunna+Colossi",
           "hidden": false,
           "image": "assets/img/portfolio/brunna-colossi.jpg",
-          "detail": "Influenciadora e jornalista com passagens pelo Grupo RBS e SBT, Brunna compartilha dicas, experiências e histórias envolventes com uma abordagem leve, autêntica e divertida nas redes sociais.\n\nConecte-se a uma audiência engajada através da sinceridade de Brunna Colossi."
+          "detail": "Influenciadora e jornalista com passagens pelo Grupo RBS e SBT, Brunna compartilha dicas, experiências e histórias envolventes com uma abordagem leve, autêntica e divertida nas redes sociais.\n\nConecte-se a uma audiência engajada através da sinceridade de Brunna Colossi.",
+          "imagePosition": ""
         },
         {
           "name": "Fábio Almeida",
@@ -441,7 +470,8 @@
           "interestQuery": "Fabio+Almeida",
           "hidden": false,
           "image": "assets/img/portfolio/fabio-almeida.jpg",
-          "detail": "Jornalista com mais de 20 anos de experiência em rádio, televisão e jornalismo investigativo, com passagem de 18 anos pelo Grupo RBS. Atualmente lidera o Caso a Caso Podcast, focado em segurança pública e justiça.\n\nAssocie sua marca a um projeto que busca ser referência regional em investigação e jornalismo."
+          "detail": "Jornalista com mais de 20 anos de experiência em rádio, televisão e jornalismo investigativo, com passagem de 18 anos pelo Grupo RBS. Atualmente lidera o Caso a Caso Podcast, focado em segurança pública e justiça.\n\nAssocie sua marca a um projeto que busca ser referência regional em investigação e jornalismo.",
+          "imagePosition": ""
         }
       ]
     },
@@ -455,7 +485,7 @@
       "cards": [
         {
           "name": "RSNASCE",
-          "location": "",
+          "location": "Rio Grande do Sul",
           "description": "Iniciativa social ligada ao ecossistema de inovação do RS.",
           "value": "Sob consulta",
           "valueLabel": "investimento",
@@ -464,11 +494,12 @@
           "interestQuery": "RSNASCE",
           "hidden": false,
           "image": "assets/img/portfolio/rsnasce.jpg",
-          "detail": "Iniciativa social ligada ao ecossistema de inovação do Rio Grande do Sul, conectando empreendedores, instituições e comunidade em projetos que fortalecem o desenvolvimento local.\n\nApoie o RSNASCE e faça parte de um movimento pelo futuro do Estado."
+          "detail": "Iniciativa social ligada ao ecossistema de inovação do Rio Grande do Sul, conectando empreendedores, instituições e comunidade em projetos que fortalecem o desenvolvimento local.\n\nApoie o RSNASCE e faça parte de um movimento pelo futuro do Estado.",
+          "imagePosition": ""
         },
         {
           "name": "Pacto Alegre",
-          "location": "",
+          "location": "Porto Alegre - RS",
           "description": "Mobilização institucional em torno do desenvolvimento de Porto Alegre.",
           "value": "Sob consulta",
           "valueLabel": "investimento",
@@ -477,11 +508,12 @@
           "interestQuery": "Pacto+Alegre",
           "hidden": false,
           "image": "assets/img/portfolio/pacto-alegre.jpg",
-          "detail": "Mobilização institucional que reúne lideranças públicas e privadas em torno do desenvolvimento de Porto Alegre, com ações voltadas à reconstrução e ao fortalecimento da cidade.\n\nApoie o Pacto Alegre e contribua para o futuro da Capital."
+          "detail": "Mobilização institucional que reúne lideranças públicas e privadas em torno do desenvolvimento de Porto Alegre, com ações voltadas à reconstrução e ao fortalecimento da cidade.\n\nApoie o Pacto Alegre e contribua para o futuro da Capital.",
+          "imagePosition": ""
         },
         {
           "name": "Instituto Retomada",
-          "location": "",
+          "location": "Rio Grande do Sul",
           "description": "Projeto social com foco em reconstrução e resiliência da comunidade.",
           "value": "Sob consulta",
           "valueLabel": "investimento",
@@ -490,11 +522,12 @@
           "interestQuery": "Instituto+Retomada",
           "hidden": false,
           "image": "assets/img/portfolio/instituto-retomada.jpg",
-          "detail": "Projeto social com foco em reconstrução e resiliência da comunidade gaúcha, apoiando famílias e territórios atingidos a retomar sua rotina com dignidade.\n\nApoie o Instituto Retomada e ajude a reconstruir vidas."
+          "detail": "Projeto social com foco em reconstrução e resiliência da comunidade gaúcha, apoiando famílias e territórios atingidos a retomar sua rotina com dignidade.\n\nApoie o Instituto Retomada e ajude a reconstruir vidas.",
+          "imagePosition": ""
         },
         {
           "name": "CPOR Porto Alegre",
-          "location": "",
+          "location": "Porto Alegre - RS",
           "description": "Iniciativa institucional ligada à formação e cidadania.",
           "value": "Sob consulta",
           "valueLabel": "investimento",
@@ -503,7 +536,8 @@
           "interestQuery": "CPOR+Porto+Alegre",
           "hidden": false,
           "image": "assets/img/portfolio/cpor-porto-alegre.jpg",
-          "detail": "Iniciativa institucional ligada à formação e à cidadania, unindo disciplina, propósito e desenvolvimento de jovens lideranças no Rio Grande do Sul.\n\nApoie o CPOR Porto Alegre e invista na formação de novas gerações."
+          "detail": "Iniciativa institucional ligada à formação e à cidadania, unindo disciplina, propósito e desenvolvimento de jovens lideranças no Rio Grande do Sul.\n\nApoie o CPOR Porto Alegre e invista na formação de novas gerações.",
+          "imagePosition": ""
         }
       ]
     },
@@ -526,20 +560,22 @@
           "interestQuery": "Centro+Cultural+Caldeira",
           "hidden": true,
           "image": "assets/img/portfolio/centro-cultural-caldeira.jpg",
-          "detail": "Coração de um polo de inovação e criatividade que o Instituto Caldeira está construindo em Porto Alegre, um ecossistema dedicado à transformação através da cultura no desenvolvimento de um distrito vibrante.\n\nSeja parceiro do Centro Cultural Caldeira e conecte-se com um ambiente de transformação e inspiração."
+          "detail": "Coração de um polo de inovação e criatividade que o Instituto Caldeira está construindo em Porto Alegre, um ecossistema dedicado à transformação através da cultura no desenvolvimento de um distrito vibrante.\n\nSeja parceiro do Centro Cultural Caldeira e conecte-se com um ambiente de transformação e inspiração.",
+          "imagePosition": ""
         },
         {
           "name": "400 Anos das Missões Jesuíticas",
           "location": "São Miguel das Missões - RS",
           "description": "Comemoração de um patrimônio histórico e cultural de reconhecimento mundial, com eventos culturais, educativos e turísticos.",
           "value": "R$ 6.000.000",
-          "valueLabel": "(R$ 2.500.000 via Lei Rouanet)",
+          "valueLabel": "investimento",
           "period": "Nov/2026",
           "periodLabel": "período",
           "interestQuery": "400+Anos+das+Missoes",
           "hidden": true,
           "image": "assets/img/portfolio/400-anos-das-missoes.jpg",
-          "detail": "Em 2026 celebraremos os 400 Anos das Missões Jesuíticas, um legado de cultura, fé e história que transcende séculos, com eventos culturais, educativos e turísticos que valorizam esse patrimônio da humanidade.\n\nSeja parceiro das comemorações e conecte sua marca à história e à cultura brasileira."
+          "detail": "Em 2026 celebraremos os 400 Anos das Missões Jesuíticas, um legado de cultura, fé e história que transcende séculos, com eventos culturais, educativos e turísticos que valorizam esse patrimônio da humanidade.\n\nSeja parceiro das comemorações e conecte sua marca à história e à cultura brasileira.",
+          "imagePosition": ""
         },
         {
           "name": "Filme \"O Segredo de Táθos\"",
@@ -552,7 +588,8 @@
           "interestQuery": "Filme+Fantastico+Laboratorio",
           "hidden": true,
           "image": "assets/img/portfolio/filme-fantastico-laboratorio.jpg",
-          "detail": "Aventura familiar brasileira que une nostalgia, tecnologia e emoção através do carismático robô Byte, com alto potencial de licenciamento e ativações de marca, aprovada via Lei do Audiovisual e ProAC ICMS.\n\nAssocie sua marca a uma plataforma de entretenimento, educação e impacto social."
+          "detail": "Aventura familiar brasileira que une nostalgia, tecnologia e emoção através do carismático robô Byte, com alto potencial de licenciamento e ativações de marca, aprovada via Lei do Audiovisual e ProAC ICMS.\n\nAssocie sua marca a uma plataforma de entretenimento, educação e impacto social.",
+          "imagePosition": ""
         },
         {
           "name": "Primavera Musical",
@@ -565,7 +602,8 @@
           "interestQuery": "Primavera+Musical",
           "hidden": true,
           "image": "assets/img/portfolio/primavera-musical.jpg",
-          "detail": "No primeiro dia da primavera, o evento transforma a cidade em um palco vibrante, com apresentações instrumentais em locais públicos e privados que celebram o renascimento e a esperança que a estação representa.\n\nSeja parceiro do Primavera Musical e leve sua marca a um momento mágico e inesquecível."
+          "detail": "No primeiro dia da primavera, o evento transforma a cidade em um palco vibrante, com apresentações instrumentais em locais públicos e privados que celebram o renascimento e a esperança que a estação representa.\n\nSeja parceiro do Primavera Musical e leve sua marca a um momento mágico e inesquecível.",
+          "imagePosition": ""
         }
       ]
     },
@@ -588,7 +626,8 @@
           "interestQuery": "Olimpiada+Sustentabilidade",
           "hidden": true,
           "image": "assets/img/portfolio/olimpiada-sustentabilidade.jpg",
-          "detail": "Competição científica nacional, gratuita e inclusiva para estudantes do ensino fundamental e médio, com formato híbrido que explora temas ambientais e incentiva a formação de novos talentos.\n\nSeja um parceiro e associe sua marca a um futuro mais verde e à próxima geração de líderes."
+          "detail": "Competição científica nacional, gratuita e inclusiva para estudantes do ensino fundamental e médio, com formato híbrido que explora temas ambientais e incentiva a formação de novos talentos.\n\nSeja um parceiro e associe sua marca a um futuro mais verde e à próxima geração de líderes.",
+          "imagePosition": ""
         },
         {
           "name": "Smart City of Rock",
@@ -601,7 +640,8 @@
           "interestQuery": "Smart+City+of+Rock",
           "hidden": true,
           "image": "assets/img/portfolio/smart-city-of-rock.jpg",
-          "detail": "Projeto que busca levar mais tecnologia à Cidade do Rock, transformando o espaço de um dos maiores festivais de música do planeta em uma verdadeira cidade inteligente, em parceria com a Rock World.\n\nTraga sua marca e ajude a conectar inovação, tecnologia e entretenimento no Rock in Rio."
+          "detail": "Projeto que busca levar mais tecnologia à Cidade do Rock, transformando o espaço de um dos maiores festivais de música do planeta em uma verdadeira cidade inteligente, em parceria com a Rock World.\n\nTraga sua marca e ajude a conectar inovação, tecnologia e entretenimento no Rock in Rio.",
+          "imagePosition": ""
         }
       ]
     }
