@@ -95,7 +95,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // them once dynamically-fetched cards have been injected into the page) ----------
 window.MGReveal = {
   initReveal: function () {
-    var revealSelector = ".diff-item, .opp-card, .vertical-card, .team-card, .case-reveal-panel, .contact-direct .person, .stats-band .stat, .section-head";
+    var revealSelector = ".diff-item, .opp-card, .vertical-card, .team-card, .case-reveal-panel, .case-card, .contact-direct .person, .stats-band .stat, .section-head";
     var items = document.querySelectorAll(revealSelector + ":not(.reveal-armed)");
     if (!items.length) return;
     items.forEach(function (el) { el.classList.add("reveal-armed"); });

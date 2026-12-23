@@ -109,7 +109,7 @@
         }
         var cardsWrap = document.querySelector("#verticals-section .grid-cards");
         if (cardsWrap && portfolio.verticals) {
-          cardsWrap.innerHTML = portfolio.verticals.map(function (v) {
+          cardsWrap.innerHTML = portfolio.verticals.filter(function (v) { return visible(v.cards).length > 0; }).map(function (v) {
             var count = visible(v.cards).length;
             return (
               '<a class="vertical-card ' + v.colorClass + '" href="portfolio.html#' + v.slug + '">' +
@@ -124,17 +124,16 @@
           setText("#cases-section .eyebrow", home.cases.eyebrow);
           setText("#cases-section h2", home.cases.title);
           setText("#cases-section p", home.cases.description);
-          [
-            [".case-1", home.cases.photoOne],
-            [".case-2", home.cases.photoTwo],
-            [".case-3", home.cases.photoThree]
-          ].forEach(function (pair) {
-            var panel = document.querySelector(pair[0]);
-            var data = pair[1];
-            if (!panel || !data) return;
-            var img = panel.querySelector("img"); if (img) { img.src = data.image; img.alt = data.label; }
-            var name = panel.querySelector(".case-reveal-name"); if (name) name.textContent = data.label;
-          });
+          var grid = document.getElementById("cases-grid");
+          if (grid && home.cases.items) {
+            grid.innerHTML = home.cases.items.map(function (it) {
+              return '<article class="case-card"><div class="case-media"><img src="' + esc(it.image) + '" alt="' + esc(it.title) + ', case MeetandGreat.Co" loading="lazy">' +
+                (it.date ? '<span class="case-date">' + esc(it.date) + "</span>" : "") + "</div>" +
+                '<div class="case-body"><span class="case-cat">' + esc(it.category) + "</span><h3>" + esc(it.title) + "</h3><p>" + esc(it.description) + "</p>" +
+                (it.link ? '<a class="case-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' + esc(it.linkLabel || "Ver mais") + ' <span aria-hidden="true">↗</span></a>' : "") +
+                "</div></article>";
+            }).join("");
+          }
           var band = document.querySelector(".stats-band");
           if (band && home.cases.stats) {
             band.innerHTML = home.cases.stats.map(function (s) {
@@ -168,14 +167,14 @@
 
         var jumpNav = document.querySelector(".jump-nav");
         if (jumpNav && data.verticals) {
-          jumpNav.innerHTML = data.verticals.map(function (v) {
+          jumpNav.innerHTML = data.verticals.filter(function (v) { return visible(v.cards).length > 0; }).map(function (v) {
             return '<a href="#' + v.slug + '">' + esc(v.navLabel) + "</a>";
           }).join("");
         }
 
         var container = document.querySelector("#vertical-blocks");
         if (container && data.verticals) {
-          container.innerHTML = data.verticals.map(function (v) {
+          container.innerHTML = data.verticals.filter(function (v) { return visible(v.cards).length > 0; }).map(function (v) {
             var cards = visible(v.cards).map(oppCardHTML).join("");
             return (
               '<section class="vertical-block ' + v.tintClass + '" id="' + v.slug + '">' +
