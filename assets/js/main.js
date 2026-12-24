@@ -38,6 +38,8 @@ document.addEventListener("DOMContentLoaded", function () {
       var body = encodeURIComponent(lines.join("\n"));
       var mailtoUrl = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + body;
       window.location.href = mailtoUrl;
+      if (typeof gtag === "function") gtag("event", "generate_lead", { method: "email" });
+      setTimeout(function () { window.location.href = "/obrigado"; }, 1500);
 
       var note = form.querySelector(".form-sent-note");
       if (note) note.style.display = "block";
@@ -56,6 +58,8 @@ document.addEventListener("DOMContentLoaded", function () {
       var text = intro + (lines.length ? "\n\n" + lines.join("\n") : "");
       var waUrl = "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
       window.open(waUrl, "_blank", "noopener");
+      if (typeof gtag === "function") gtag("event", "generate_lead", { method: "whatsapp" });
+      setTimeout(function () { window.location.href = "/obrigado"; }, 1500);
 
       var note = form.querySelector(".form-sent-note");
       if (note) note.style.display = "block";
