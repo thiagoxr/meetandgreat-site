@@ -157,6 +157,7 @@ collections:
             name: "time"
             widget: "object"
             fields:
+              - { label: "Ocultar toda a seção Time", name: "hidden", widget: "boolean", default: false }
               - { label: "Eyebrow", name: "eyebrow", widget: "string" }
               - { label: "Título", name: "title", widget: "string" }
               - label: "Membros do time"
