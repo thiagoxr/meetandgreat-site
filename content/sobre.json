@@ -18,7 +18,7 @@
     "eyebrow": "Time",
     "title": "Quem está por trás da MeetandGreat.Co",
     "members": [
-      { "name": "Thiago Ribeiro", "role": "Founder", "photo": "assets/img/thiago.jpg", "description": "15+ anos de atuação em eventos, marketing, captação de recursos e comunicação. Lidera a estratégia comercial e a curadoria do portfólio de oportunidades da MeetandGreat.Co.", "email": "thiago@meetandgreat.co", "whatsapp": "5551982022962", "hidden": false },
+      { "name": "Thiago Ribeiro", "role": "Founder", "photo": "assets/img/thiago.jpg", "description": "15+ anos de atuação em eventos, marketing, captação de recursos e comunicação. Lidera a estratégia comercial e a curadoria do portfólio de oportunidades da MeetandGreat.Co.", "email": "thiago@meetandgreat.co", "whatsapp": "5551982022962", "hidden": true },
       { "name": "Alexandre Akira", "role": "Cofounder", "photo": "assets/img/akira.jpg", "description": "Executivo com forte histórico em inovação e tecnologia, aliado a um perfil comercial que ajuda a estruturar novas frentes de negócio e parcerias estratégicas.", "email": "akira@meetandgreat.co", "whatsapp": "5511988718556", "hidden": false }
     ]
   },
