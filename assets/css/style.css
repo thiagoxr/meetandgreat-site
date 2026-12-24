@@ -621,6 +621,14 @@ section.tight { padding: 56px 0; }
 }
 .team-card .role { color: var(--brand-blue); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; }
 .team-card a.linkedin { font-weight: 700; font-size: .85rem; color: var(--brand-blue); }
+.team-card a.linkedin {
+  display: inline-flex; align-items: center;
+  margin: 12px 10px 0 0; padding: 8px 16px;
+  border: 1.5px solid currentColor; border-radius: 999px;
+  line-height: 1.2; transition: background .2s, color .2s;
+}
+.team-card a.linkedin:hover { background: var(--brand-blue); color: #fff; border-color: var(--brand-blue); }
+.team-card a.whatsapp-link:hover { background: #25a95a; color: #fff; border-color: #25a95a; }
 
 /* ---------- Differentiators list ---------- */
 .diff-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
