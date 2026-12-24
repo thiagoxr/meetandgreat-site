@@ -891,3 +891,5 @@ footer a.social-link svg { width: 16px; height: 16px; flex-shrink: 0; }
   .case-reveal-panel img { transform: scale(1.08); }
   .case-reveal-panel:hover img, .case-reveal-panel:focus-visible img, .case-reveal-panel.is-open img { transform: scale(1); }
 }
+
+[hidden] { display: none !important; }
