@@ -196,6 +196,8 @@
           if (list) list.innerHTML = visible(data.missao.items).map(diffItemHTML).join("");
         }
         if (data.time) {
+          var timeSec = document.querySelector("#time");
+          if (timeSec) timeSec.hidden = !!data.time.hidden;
           setText("#time .eyebrow", data.time.eyebrow);
           setText("#time h2", data.time.title);
           var teamWrap = document.querySelector("#time-cards");
